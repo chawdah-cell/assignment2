@@ -1,0 +1,13 @@
+<div class="card mb-3" style="max-width: 600px;">
+  <img [src]="recipe.image" class="card-img-top" [alt]="recipe.name">
+  <div class="card-body">
+    <h5 class="card-title">{{ recipe.name }}</h5>
+    <p class="card-text"><strong>Cuisine:</strong> {{ recipe.cuisine }}</p>
+    <p class="card-text"><strong>Difficulty:</strong> {{ recipe.difficulty }}</p>
+    <p class="card-text"><strong>Prep:</strong> {{ recipe.prepTimeMinutes }} mins | <strong>Cook:</strong> {{ recipe.cookTimeMinutes }} mins | <strong>Servings:</strong> {{ recipe.servings }}</p>
+    <h6>Ingredients:</h6>
+    <ul>
+      <li *ngFor="let ingredient of recipe.ingredients">{{ ingredient }}</li>
+    </ul>
+  </div>
+</div>

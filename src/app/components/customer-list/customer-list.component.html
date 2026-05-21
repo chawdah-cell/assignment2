@@ -1,0 +1,13 @@
+<div class="customer-list-container">
+  <div class="list-header">
+    <h2>Northwind Customers</h2>
+    <span class="customer-count">{{ customers.length }} customers</span>
+  </div>
+
+  <div class="customer-list">
+    <app-customer
+      *ngFor="let customer of customers"
+      [customerId]="customer.id">
+    </app-customer>
+  </div>
+</div>

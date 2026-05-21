@@ -1,0 +1,14 @@
+<div class="customer-card" *ngIf="customer">
+  <div class="customer-header">
+    <span class="customer-id">{{ customer.id }}</span>
+    <h3>{{ customer.companyName }}</h3>
+  </div>
+  <div class="customer-body">
+    <p><strong>Contact:</strong> {{ customer.contactName }}</p>
+    <p><strong>Title:</strong> {{ customer.contactTitle }}</p>
+    <p><strong>Address:</strong> {{ customer.address }}, {{ customer.city }}, {{ customer.postalCode }}</p>
+    <p><strong>Country:</strong> {{ customer.country }}</p>
+    <p><strong>Phone:</strong> {{ customer.phone }}</p>
+    <p *ngIf="customer.fax"><strong>Fax:</strong> {{ customer.fax }}</p>
+  </div>
+</div>
